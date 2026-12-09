@@ -3,5 +3,5 @@ print("Es medionoche y escuchas ruido en el salón")
 decision = input("Que vas a hacer, te quedas donde estas, o vas a mirar")
 if decisión == "mirar":
 	print("Vas a ver que pasa")
-else
+else:
 	print("Serán imaginaciones tuyas")
